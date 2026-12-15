@@ -1,6 +1,6 @@
 # @open-chat-go/client
 
-Embeddable **TypeScript / React client** for [Open Chat](https://github.com/msgmate-io/open-chat-go).
+Embeddable **TypeScript / React client** for [Open Chat](https://git.msgmate.io/open-chat/open-chat-go).
 
 It lets another web application (e.g. Little World) talk to an Open Chat backend
 **directly from the browser** — no backend relay needed — and ship a fully styled
@@ -21,14 +21,18 @@ bot manager/editor that matches the Open Chat design system.
 
 ## Installation
 
-The package is distributed from a **public GitHub repo** with the built `dist/`
-committed to release tags, so you can install it with no auth and no build step:
+The package is distributed from the **public Forgejo repository** at
+`git.msgmate.io` with the built `dist/` committed to release tags, so you can
+install it with no auth and no build step:
 
 ```bash
-npm i github:msgmate-io/open-chat-go-js-client#<tag>
+npm i git+https://git.msgmate.io/open-chat/open-chat-go-js-client.git#<tag>
 # e.g.
-npm i github:msgmate-io/open-chat-go-js-client#v0.1.0
+npm i git+https://git.msgmate.io/open-chat/open-chat-go-js-client.git#v0.1.2
 ```
+
+SSH clients can use
+`git+ssh://git@git.msgmate.io:2222/open-chat/open-chat-go-js-client.git#<tag>`.
 
 React is an optional peer dependency — only needed if you use the `./react` entry.
 

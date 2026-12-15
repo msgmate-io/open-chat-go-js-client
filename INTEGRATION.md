@@ -12,7 +12,7 @@
 ## 1. What this client is
 
 `@open-chat-go/client` is an embeddable TypeScript/React client for an
-[Open Chat](https://github.com/msgmate-io/open-chat-go) backend. It has three layers,
+[Open Chat](https://git.msgmate.io/open-chat/open-chat-go) backend. It has three layers,
 exposed as subpath exports:
 
 | Import path                        | What it is                                                        | Needs React? |
@@ -21,8 +21,9 @@ exposed as subpath exports:
 | `@open-chat-go/client/react`       | React provider, hooks, `BotManager`/`BotEditor`, UI primitives    | Yes          |
 | `@open-chat-go/client/styles.css`  | Bundled Open Chat design system (tokens + component styles)       | No           |
 
-The package is distributed from a **public GitHub repo** with the built `dist/`
-committed to release tags, so it installs with no auth and no build step.
+The package is distributed from the **public Forgejo repository** at
+`git.msgmate.io` with the built `dist/` committed to release tags, so it
+installs with no auth and no build step.
 
 The goal of the integration: the host app's browser talks to Open Chat **directly**
 (over CORS, with a bearer token) instead of proxying every call through the host's own
@@ -59,9 +60,9 @@ integrating with:
 ## 3. Installation
 
 ```bash
-npm i github:msgmate-io/open-chat-go-js-client#<tag>
+npm i git+https://git.msgmate.io/open-chat/open-chat-go-js-client.git#<tag>
 # e.g.
-npm i github:msgmate-io/open-chat-go-js-client#v0.1.0
+npm i git+https://git.msgmate.io/open-chat/open-chat-go-js-client.git#v0.1.2
 ```
 
 - `react` and `react-dom` are **optional peer dependencies** — only required if you use
@@ -423,7 +424,7 @@ A checklist to integrate the bot manager into a host app:
 2. **Open Chat backend:**
    - [ ] Confirm the host origin is in `CORS_ALLOWED_ORIGINS` (§2).
 3. **Frontend (host):**
-   - [ ] `npm i github:msgmate-io/open-chat-go-js-client#<tag>`.
+   - [ ] `npm i git+https://git.msgmate.io/open-chat/open-chat-go-js-client.git#<tag>`.
    - [ ] `import "@open-chat-go/client/styles.css"` once.
    - [ ] `createOpenChatClient({ baseUrl, auth: { tokenProvider } })`.
    - [ ] Wrap the target area in `<OpenChatProvider client={client}>`.

@@ -1,6 +1,6 @@
 {
   "name": "@open-chat-go/client",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Embeddable TypeScript/React client for Open Chat: scoped browser-token auth, typed API client, and a self-contained bot manager/editor built on the Open Chat design system.",
   "license": "AGPL-3.0-or-later",
   "type": "module",
