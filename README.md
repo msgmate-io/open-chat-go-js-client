@@ -202,7 +202,8 @@ examples/
 
 ### Releasing
 
-Run the **Release** workflow (`.github/workflows/release.yml`) via
-`Actions → Release → Run workflow`. It typechecks, tests, builds, commits `dist/`,
-and creates/updates the tag. Keeping `dist/` committed is what makes the git-URL
-install work without a build step.
+Releases are cut from the monorepo: bump `package.json`, then dispatch the
+`tag-js-client-release.yaml` workflow in `open-chat/open-chat-go`. It typechecks,
+tests, builds, commits `dist/`, and creates/updates the `v<version>` tag on this
+repository. Keeping `dist/` committed is what makes the git-URL install work
+without a build step.
